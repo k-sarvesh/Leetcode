@@ -42,6 +42,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/k-sarvesh/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/k-sarvesh/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/k-sarvesh/Leetcode/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/k-sarvesh/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/k-sarvesh/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/k-sarvesh/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -84,6 +85,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/k-sarvesh/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/k-sarvesh/Leetcode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/k-sarvesh/Leetcode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/k-sarvesh/Leetcode/tree/master/0050-powx-n) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/k-sarvesh/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0486-predict-the-winner](https://github.com/k-sarvesh/Leetcode/tree/master/0486-predict-the-winner) |
@@ -184,6 +186,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/k-sarvesh/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0008-string-to-integer-atoi](https://github.com/k-sarvesh/Leetcode/tree/master/0008-string-to-integer-atoi) |
+| [0013-roman-to-integer](https://github.com/k-sarvesh/Leetcode/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/k-sarvesh/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/k-sarvesh/Leetcode/tree/master/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/k-sarvesh/Leetcode/tree/master/0344-reverse-string) |
