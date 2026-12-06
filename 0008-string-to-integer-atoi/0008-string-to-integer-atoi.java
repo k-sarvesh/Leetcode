@@ -1,4 +1,3 @@
-
 class Solution {
     public int myAtoi(String s) {
         int n = s.length();
