@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/k-sarvesh/Leetcode/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/k-sarvesh/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/k-sarvesh/Leetcode/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/k-sarvesh/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/k-sarvesh/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -60,6 +61,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/k-sarvesh/Leetcode/tree/master/0015-3sum) |
 | [0148-sort-list](https://github.com/k-sarvesh/Leetcode/tree/master/0148-sort-list) |
 | [0645-set-mismatch](https://github.com/k-sarvesh/Leetcode/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/k-sarvesh/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -168,6 +170,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/k-sarvesh/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/k-sarvesh/Leetcode/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/k-sarvesh/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0141-linked-list-cycle](https://github.com/k-sarvesh/Leetcode/tree/master/0141-linked-list-cycle) |
