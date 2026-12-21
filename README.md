@@ -8,6 +8,7 @@
 | [0015-3sum](https://github.com/k-sarvesh/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/k-sarvesh/Leetcode/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/k-sarvesh/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0046-permutations](https://github.com/k-sarvesh/Leetcode/tree/master/0046-permutations) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/k-sarvesh/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0209-minimum-size-subarray-sum](https://github.com/k-sarvesh/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/k-sarvesh/Leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -234,6 +235,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/k-sarvesh/Leetcode/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/k-sarvesh/Leetcode/tree/master/0046-permutations) |
 ## Bracket Sequences
 |  |
 | ------- |
