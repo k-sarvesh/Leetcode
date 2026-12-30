@@ -31,6 +31,7 @@
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/k-sarvesh/Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/k-sarvesh/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/k-sarvesh/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1732-find-the-highest-altitude](https://github.com/k-sarvesh/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/k-sarvesh/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2029-stone-game-ix](https://github.com/k-sarvesh/Leetcode/tree/master/2029-stone-game-ix) |
 | [2073-time-needed-to-buy-tickets](https://github.com/k-sarvesh/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
@@ -273,4 +274,5 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/k-sarvesh/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/k-sarvesh/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/k-sarvesh/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/k-sarvesh/Leetcode/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
