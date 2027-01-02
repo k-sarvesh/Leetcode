@@ -188,6 +188,7 @@
 | [0015-3sum](https://github.com/k-sarvesh/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/k-sarvesh/Leetcode/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/k-sarvesh/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0125-valid-palindrome](https://github.com/k-sarvesh/Leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/k-sarvesh/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/k-sarvesh/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/k-sarvesh/Leetcode/tree/master/0148-sort-list) |
@@ -209,6 +210,7 @@
 | [0020-valid-parentheses](https://github.com/k-sarvesh/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/k-sarvesh/Leetcode/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/k-sarvesh/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0125-valid-palindrome](https://github.com/k-sarvesh/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/k-sarvesh/Leetcode/tree/master/0344-reverse-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/k-sarvesh/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sliding Window
